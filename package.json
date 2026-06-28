@@ -18,7 +18,7 @@
     "colors": "latest",
     "commander": "latest",
     "fs": "0.0.2",
-    "js-yaml": "^3.7.0",
+    "js-yaml": "^5.2.0",
     "json-stringify": "^1.0.0",
     "opn": "latest",
     "winston": "latest"
